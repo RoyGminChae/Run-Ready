@@ -1,0 +1,49 @@
+.outfit-suggestion-container {
+    padding: 1.5rem;
+    border: 1px solid #eee;
+    border-radius: 0.75rem;
+    background-color: #fff;
+}
+
+.outfit-suggestion-container, .outfit-suggestion-card {
+    box-shadow: 0 0 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+.outfit-suggestion-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+.outfit-suggestion-grid {
+
+    display: grid;
+    /*
+        css will ignore max if min > max,
+        minmax() is used with only grid
+    */
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    gap: 0.75rem;
+}
+
+.outfit-suggestion-card {
+    border: 1px solid #eee;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.outfit-suggestion-card img {
+    max-width: 100%;
+    border-radius: 0.25rem;
+}
+
+.outfit-suggestion-name {
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
